@@ -279,10 +279,11 @@ ul.main-menu {
   transform: translateY(-10px);
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
   color: #362b48;
+  filter: grayscale(100%);
 }
 
 a.media-object.project-card:focus{
-  color: #1800ad;
+  color: #1800ad !important;
 }
 
 .project-card img {
