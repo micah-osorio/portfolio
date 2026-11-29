@@ -272,12 +272,16 @@ ul.main-menu {
   color: #1800ad;
   border-radius: 0.5em;
   border: 2px solid #1800ad;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;  
 }
 
-.project-card:hover{
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
   color: #362b48;
   opacity: 75%;
 }
+
 
 .project-card img {
   width: 100%;
