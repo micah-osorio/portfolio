@@ -22,9 +22,14 @@
 
 /*base*/
 
-a {
-   color: var(--blue);
-   text-decoration: 2px underline var(--blue);
+a.about {
+ color: var(--blue);
+ text-decoration: underline;
+}
+
+a.about:hover {
+ color: var(--lilac);
+ text-decoration: underline;
 }
 
 /* layout */
